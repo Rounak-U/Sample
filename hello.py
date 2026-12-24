@@ -2,7 +2,6 @@
 
 
 def greet(name: str = "World") -> str:
-    """Return a friendly greeting."""
     return f"debam, {name}!"
 
 
